@@ -13,7 +13,7 @@ In the App-Epilepsy-PatientFacing App repository  https://github.com/openmind-co
 More detailed information on the DMP can be found here: https://github.com/openmind-consortium/App-Epilepsy-PatientFacingApp-/wiki/2.-Data-Management-Platform---Source-Codes
 
 ## Analytical Tools ##
-The detailed information on sharing of analytical tools can be found here: https://github.com/openmind-consortium/App-Epilepsy-PatientFacingApp-/wiki/Data-Handling-Tools---mef3-and-convertors
+The detailed information on sharing of analytical tools including data handling and convertors can be found here: https://github.com/openmind-consortium/App-Epilepsy-PatientFacingApp-/wiki/3.-Data-Handling-Tools---mef3-and-convertors
 
 
 ## Contact ##
