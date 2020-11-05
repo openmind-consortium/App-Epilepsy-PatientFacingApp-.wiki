@@ -1,1 +1,1 @@
-### Mayo Clinic Epilepsy Patient Assistant Device - Basic information version 1.0 ###
+### Mayo Clinic tools for Open Mind Consortium - version 1.0 ###
