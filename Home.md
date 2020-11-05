@@ -10,7 +10,7 @@ More detailed information can be found here: https://github.com/openmind-consort
 ## Data Management Platform - source codes ##
 In the App-Epilepsy-PatientFacing App repository  https://github.com/openmind-consortium/App-Mayo-PatientFacingApp-, there is a source code for DataManagementPlatform, that is a older tested version of EPAD with major functions (such as continuous streaming) included.
 
-More detailed information on the DMP can be found here: https://github.com/openmind-consortium/App-Epilepsy-PatientFacingApp-/wiki/Data-Management-Platform---Source-Codes.
+More detailed information on the DMP can be found here: https://github.com/openmind-consortium/App-Epilepsy-PatientFacingApp-/wiki/2.-Data-Management-Platform---Source-Codes
 
 ## Analytical Tools ##
 The detailed information on sharing of analytical tools can be found here: https://github.com/openmind-consortium/App-Epilepsy-PatientFacingApp-/wiki/Data-Handling-Tools---mef3-and-convertors
