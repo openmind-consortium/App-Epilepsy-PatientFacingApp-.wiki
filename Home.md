@@ -3,7 +3,9 @@
 Mayo Epilepsy Personal Assistant Device and Mayo Data Management Platform are both Researcher and Patient facing application. 
 
 ## Current Epilepsy Patient Assist Device (EPAD) version - just copy and run it ##
-Here in this repository, you can find a compiled version of current EPAD version (https://github.com/openmind-consortium/App-Epilepsy-ResearchFacingApp). More detailed information can be found here: https://github.com/openmind-consortium/App-Epilepsy-PatientFacingApp-/wiki/1.-Epilepsy-Patient-Assistant-Device-(EPAD)
+Here in this repository, you can find a compiled version of current EPAD version (https://github.com/openmind-consortium/App-Epilepsy-ResearchFacingApp). 
+
+More detailed information can be found here: https://github.com/openmind-consortium/App-Epilepsy-PatientFacingApp-/wiki/1.-Epilepsy-Patient-Assistant-Device-(EPAD)
 
 ## Data Management Platform - source codes ##
 In the App-Epilepsy-PatientFacing App repository  https://github.com/openmind-consortium/App-Mayo-PatientFacingApp-, there is a source code for DataManagementPlatform, that is a older tested version of EPAD with major functions (such as continuous streaming) included.
