@@ -1,5 +1,5 @@
 ### Mayo Team ###
-* PI - Gregory A. Worrell
+* **PI - Gregory A. Worrell**
 * Vaclav Kremen, MSc.Eng.Ph.D. & Benjamin Brinkmann, Ph.D.
 * Neurosurgeon - Jamie van Gompel, M.D.
 * Dan Crepeau
