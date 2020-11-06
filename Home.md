@@ -4,7 +4,7 @@ Mayo Epilepsy Personal Assistant Device and Mayo Data Management Platform are bo
 
 The tools have been developed by team from a group of prof. Gregory A. Worrell at Mayo Clinic that established a Bioelectronics Neurophysiology and Engineering (BNE) Laboratory. More information about the group can be found at: https://www.mayo.edu/research/labs/bioelectronics-neurophysiology-engineering/overview
 
-## Current Epilepsy Patient Assist Device (EPAD) version - just copy and run it ##
+## Epilepsy Patient Assist Device (EPAD) - just copy and run it ##
 Here in this repository, you can find a compiled version of current EPAD version (https://github.com/openmind-consortium/App-Epilepsy-ResearchFacingApp). 
 
 More detailed information can be found here: https://github.com/openmind-consortium/App-Epilepsy-PatientFacingApp-/wiki/1.-Epilepsy-Patient-Assistant-Device-(EPAD)
