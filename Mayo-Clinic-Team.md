@@ -29,3 +29,5 @@
 ### University of Minnesota Veterinary Medicine Team ###
 Ned Patterson, DVM
 
+## Contact ##
+If you have any questions don't hesitate to contact Vaclav @: kremen.vaclav(at)mayo.edu
