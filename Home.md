@@ -20,7 +20,7 @@ The detailed information on sharing of analytical tools including data handling 
 ## Hardware Tools ##
 ###External battery pack for investigational Medtronic Summit RC+S CTM device###
 The detailed information how to assemble external battery pack for CTM for needs of long-term streaming of the data: 
-
+https://github.com/openmind-consortium/App-Epilepsy-PatientFacingApp-/blob/master/2019%20CTM%20External%20Battery%20Pack%20by%20Mayo%20team%20doc%20v1.pdf
 
 ## Contact ##
 If you have any questions don't hesitate to contact Vaclav @: kremen.vaclav(at)mayo.edu 
