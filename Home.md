@@ -22,7 +22,7 @@ The detailed information on sharing of analytical tools including data handling 
 The detailed information how to assemble external battery pack for CTM for needs of long-term streaming of the data: 
 https://github.com/openmind-consortium/App-Epilepsy-PatientFacingApp-/blob/master/2019%20CTM%20External%20Battery%20Pack%20by%20Mayo%20team%20doc%20v1.pdf
 
-3-D printing stl files for CTM twist lock for above battery pack is here: 2019 CTM-B-mate_V4.stl
+3-D printing stl files for CTM twist lock for above battery pack is here: https://github.com/openmind-consortium/App-Epilepsy-PatientFacingApp-/blob/master/2019%20CTM-B-mate_V4.stl
 
 ## Contact ##
 If you have any questions don't hesitate to contact Vaclav @: kremen.vaclav(at)mayo.edu 
