@@ -19,7 +19,9 @@ The detailed information on sharing of analytical tools including data handling 
 
 ## Hardware Tools ##
 ### External battery pack for investigational Medtronic Summit RC+S CTM device 
+
 _version 1.1, updated Feb 2022_
+
 The detailed information how to assemble external battery pack for CTM for needs of long-term streaming of the data: 
 https://github.com/openmind-consortium/App-Epilepsy-PatientFacingApp-/blob/master/2022%20CTM%20External%20Battery%20Pack%20v1.1.pdf
 
