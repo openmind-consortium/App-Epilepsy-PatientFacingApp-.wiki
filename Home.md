@@ -18,7 +18,7 @@ More detailed information on the DMP can be found here: https://github.com/openm
 The detailed information on sharing of analytical tools including data handling and convertors can be found here: https://github.com/openmind-consortium/App-Epilepsy-PatientFacingApp-/wiki/3.-Data-Handling-Tools---mef3-and-convertors
 
 ## Hardware Tools ##
-### External battery pack for investigational Medtronic Summit RC+S CTM device
+### External battery pack for investigational Medtronic Summit RC+S CTM device version 1.1, updated Feb 2022
 The detailed information how to assemble external battery pack for CTM for needs of long-term streaming of the data: 
 https://github.com/openmind-consortium/App-Epilepsy-PatientFacingApp-/blob/master/2022%20CTM%20External%20Battery%20Pack%20v1.1.pdf
 
